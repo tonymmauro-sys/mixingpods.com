@@ -21,7 +21,7 @@ You do not need a www-to-apex redirect in this repo. That can be handled later i
 ## What changed from WordPress
 
 - Permalinks are preserved (for example `/hey-dad-whats-up/`).
-- The contact form is a placeholder with a `mailto:tony@mixingpods.com` link, until a spam-protected form is added (a Cloudflare Pages Function plus Turnstile, or a free form service such as Formspree or Basin).
+- The contact page and form were removed (the form only collected spam). `/contact` and `/contact/` redirect to the homepage.
 - Comment forms were removed. The existing 28 comments remain as static text.
 - WordPress admin, login, xmlrpc, and REST API links were stripped.
 - The ~88 MB self-hosted MP4 (`MP2-Change-Requires-a-Foundation-of-Trust.mp4`) is **not** in this repo. Cloudflare Pages rejects files over 25 MiB. The Dad Pool post already embeds the same story on Vimeo (`https://player.vimeo.com/video/426758117`). The original file can be uploaded later to Cloudflare R2 (or YouTube) if you want a self-hosted copy.
